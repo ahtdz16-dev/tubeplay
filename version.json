@@ -1,11 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "size": 7975654,
-  "sha256": "f2f7070d3def117da2bc003b551b9dfc0cef0ec0e66f75a93c7b5c1d24df93c3",
+  "sha256": "b6ae3f28c64b1124307494d821c021c3469096766da292ad73d4cc57725e213c",
   "parts": [
-    "1kg4RL8lm-SmehQwdZ0UAcY1Q7XJ6M-Id",
-    "17sowM76SoEHrIyRDRhQ2cXgWDQ1o2JeX"
+    "1vkZstSmvXHe9o9vJTgbfMPwbibPw2S-T"
   ],
-  "notes": "Faster music, smarter player, auto updates"
+  "notes": "Smoother auto quality, keeps your spot, faster music, watch time"
 }
