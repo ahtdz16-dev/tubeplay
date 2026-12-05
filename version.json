@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "size": 8188897,
-  "sha256": "6a5a2c1aef15006ded94ba80438445c0c7fccb02279a57fcb34ad09b1b7169ac",
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "size": 8666300,
+  "sha256": "3cb60d01a60ca04ffe8282ccbfd5b6dd5d3c5df3db43bc11d2cfb7a2ca839c2f",
   "parts": [
-    "1M0S0PgYv5dFP9fIZKMgxMkunyCynNapB"
+    "1MsRrm7heIEkfhEGkdpPAh0JD9-nvZw1m"
   ],
-  "notes": "New themes (Galaxy, Fireworks, Blocky), theme presets, multiple accounts, music For you, save songs to your music, separate video and music equalizer, faster feed"
+  "notes": "Sunset Neon and Snow themes, see-through bars and sheets, smoother feed, Bluetooth sync, song finder reads the screen, cleaner settings"
 }
