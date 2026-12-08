@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.2",
-  "size": 8666304,
-  "sha256": "d7ccb43060ff77b467ea8a139902cefc40fbe27a609d64bbdce21617b6cdf48a",
+  "versionCode": 8,
+  "versionName": "1.4.3",
+  "size": 8764604,
+  "sha256": "17fdb426dae1a7db30a11dc853ae4513f1be6fe976ea4f560b213379de0a2235",
   "parts": [
-    "1pl7q__89PVs92xX2xLukGwjfJxCxq3LI"
+    "18cJ_pPN4u93lEApTklcOfpy_-Wk9Jdgq"
   ],
-  "notes": "See-through starts off (full in Liquid Glass), Back keeps your place, cleaner settings"
+  "notes": "Watch queue, end-of-video picks, floating music bar, smoother mini player, better feed"
 }
