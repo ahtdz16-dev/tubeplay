@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.3",
-  "size": 8764604,
-  "sha256": "17fdb426dae1a7db30a11dc853ae4513f1be6fe976ea4f560b213379de0a2235",
+  "versionCode": 9,
+  "versionName": "1.4.4",
+  "size": 8780988,
+  "sha256": "d2ede512ea73fc36a267957907fecb45602b3e014166f2202d0f7e9aca21a873",
   "parts": [
-    "18cJ_pPN4u93lEApTklcOfpy_-Wk9Jdgq"
+    "10G9NbpP-QOL6HR7QM2vmhmHRIKtCezGL"
   ],
-  "notes": "Watch queue, end-of-video picks, floating music bar, smoother mini player, better feed"
+  "notes": "Channel pictures, Arabic font, saved queue, cleaner sound, smoother player"
 }
